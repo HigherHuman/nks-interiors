@@ -18,10 +18,6 @@ export default function About() {
                 backgroundPosition: 'center'
               }}
             >
-              {/* Fallback text if image isn't loaded */}
-              <div className="absolute inset-0 flex items-center justify-center text-slate-400 font-medium">
-                Photo of Naveen / Team
-              </div>
             </div>
             
             {/* Floating Experience Badge */}
